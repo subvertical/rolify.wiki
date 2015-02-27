@@ -1,3 +1,1 @@
-Here is the pull request (documentation) for the fork:
-
-https://github.com/RolifyCommunity/rolify/pull/255
+[Here](https://github.com/RolifyCommunity/rolify/pull/255) is the pull request (documentation) for the fork. Note that it was rejected. They claimed to have solved the issue in version 4.0, but, if it was fixed, it was in a very different way (I was not able to use it successfully).
